@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-11-28T20:45:04.673914",
+  "fetched_at": "2026-11-29T21:09:15.877709",
   "county": "Travis",
   "source": "Travis County, TX -- tccsearch.org Recorder + TCAD Parcels",
   "date_range": {
-    "start": "2026-10-29",
-    "end": "2026-11-28"
+    "start": "2026-10-30",
+    "end": "2026-11-29"
   },
   "total": 12,
   "new_7d": 0,
