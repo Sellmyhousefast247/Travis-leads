@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-20T17:37:20.004457",
+  "fetched_at": "2026-12-21T21:27:20.249081",
   "county": "Travis",
   "source": "Travis County, TX -- tccsearch.org Recorder + TCAD Parcels",
   "date_range": {
-    "start": "2026-11-20",
-    "end": "2026-12-20"
+    "start": "2026-11-21",
+    "end": "2026-12-21"
   },
   "total": 10,
   "new_7d": 1,
@@ -45,7 +45,7 @@
         "Has address"
       ],
       "score": 78,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "a63d34255684c5e7",
       "content_hash": "18496771ee2c5942",
@@ -80,7 +80,7 @@
         "Has address"
       ],
       "score": 78,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "24362cd39a01e803",
       "content_hash": "bfd0c2f70c5fd540",
@@ -149,7 +149,7 @@
         "Has address"
       ],
       "score": 73,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-10",
       "rid": "b4d8b26d4cf7c35b",
       "content_hash": "2d09cf577a9df2d1",
@@ -183,7 +183,7 @@
         "Has address"
       ],
       "score": 73,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-10",
       "rid": "3d4cdae7edf5d3e8",
       "content_hash": "807a7bc3a5912c53",
@@ -217,7 +217,7 @@
         "Has address"
       ],
       "score": 73,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-10",
       "rid": "40ae74f2dba3ace7",
       "content_hash": "637e37fcd595aa34",
@@ -251,7 +251,7 @@
         "Has address"
       ],
       "score": 73,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-10",
       "rid": "45cc36863add421b",
       "content_hash": "38ddc8dd83387619",
@@ -285,7 +285,7 @@
         "Has address"
       ],
       "score": 73,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-10",
       "rid": "792105690f5ec8ee",
       "content_hash": "36e14b1d47bc86af",
