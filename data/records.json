@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-22T19:49:10.349779",
+  "fetched_at": "2026-12-23T19:28:10.250199",
   "county": "Travis",
   "source": "Travis County, TX -- tccsearch.org Recorder + TCAD Parcels",
   "date_range": {
-    "start": "2026-11-22",
-    "end": "2026-12-22"
+    "start": "2026-11-23",
+    "end": "2026-12-23"
   },
   "total": 10,
-  "new_7d": 1,
+  "new_7d": 0,
   "with_address": 10,
   "by_cat": {
     "FC": 0,
@@ -45,7 +45,7 @@
         "Has address"
       ],
       "score": 78,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "a63d34255684c5e7",
       "content_hash": "bbf98e1d6bbd3dbc",
@@ -80,7 +80,7 @@
         "Has address"
       ],
       "score": 78,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "24362cd39a01e803",
       "content_hash": "45b885f1cd4c8154",
@@ -149,7 +149,7 @@
         "Has address"
       ],
       "score": 73,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-10",
       "rid": "b4d8b26d4cf7c35b",
       "content_hash": "55b3ace3cd6ae999",
@@ -183,7 +183,7 @@
         "Has address"
       ],
       "score": 73,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-10",
       "rid": "3d4cdae7edf5d3e8",
       "content_hash": "12bf9d925d207cad",
@@ -217,7 +217,7 @@
         "Has address"
       ],
       "score": 73,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-10",
       "rid": "40ae74f2dba3ace7",
       "content_hash": "ee25eb6a4d31e620",
@@ -251,7 +251,7 @@
         "Has address"
       ],
       "score": 73,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-10",
       "rid": "45cc36863add421b",
       "content_hash": "625b460f1a3f3d29",
@@ -285,7 +285,7 @@
         "Has address"
       ],
       "score": 73,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-10",
       "rid": "792105690f5ec8ee",
       "content_hash": "8a65ceeb90ce55b3",
